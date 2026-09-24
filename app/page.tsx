@@ -1,3 +1,6 @@
+import Button from "@/components/shared/Button";
+import Input from "@/components/shared/Input";
+
 const swatches = [
   { name: "brand-950", className: "bg-brand-950" },
   { name: "brand-900", className: "bg-brand-900" },
@@ -57,6 +60,40 @@ export default function Home() {
           <p className="font-sans text-lg font-semibold text-brand-950">
             Mukta Mahee body text, weight 600
           </p>
+        </div>
+      </section>
+
+      <section className="flex flex-col gap-4">
+        <h2 className="font-heading text-2xl font-medium text-brand-900">
+          Buttons
+        </h2>
+        <div className="flex flex-wrap gap-4">
+          <Button>Primary</Button>
+          <Button variant="secondary">Secondary</Button>
+        </div>
+      </section>
+
+      <section className="flex flex-col gap-4">
+        <h2 className="font-heading text-2xl font-medium text-brand-900">
+          Inputs
+        </h2>
+        <div className="flex max-w-sm flex-col gap-6">
+          <div className="flex flex-col gap-2">
+            <span className="font-sans text-sm text-brand-950">Default</span>
+            <Input placeholder="Default state" />
+          </div>
+          <div className="flex flex-col gap-2">
+            <span className="font-sans text-sm text-brand-950">Focused</span>
+            <Input placeholder="Focused state" autoFocus />
+          </div>
+          <div className="flex flex-col gap-2">
+            <span className="font-sans text-sm text-brand-950">Error</span>
+            <Input
+              placeholder="Error state"
+              defaultValue="invalid@"
+              error="Enter a valid email address"
+            />
+          </div>
         </div>
       </section>
     </main>
